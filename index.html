@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101827" />
+  <title>Darts Checkout Practice</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero card">
+      <div>
+        <p class="eyebrow">Checkout practice</p>
+        <h1 id="score">--</h1>
+        <p id="rangeLabel">Easy · 40–80</p>
+      </div>
+      <button id="nextBtn" class="secondary">Next Checkout</button>
+    </section>
+
+    <section class="card route-card">
+      <p class="label">Recommended route</p>
+      <div id="route" class="route">Tap Next Checkout</div>
+      <p id="routeNote" class="note">Practice on a real board, then record the result.</p>
+    </section>
+
+    <section class="card">
+      <p class="label">Difficulty</p>
+      <div class="segmented" role="group" aria-label="Difficulty">
+        <button class="difficulty active" data-level="easy">Easy</button>
+        <button class="difficulty" data-level="medium">Medium</button>
+        <button class="difficulty" data-level="hard">Hard</button>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button id="hitBtn" class="hit">Hit</button>
+      <button id="missBtn" class="miss">Miss</button>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat card">
+        <span id="attempts">0</span>
+        <p>Attempts</p>
+      </div>
+      <div class="stat card">
+        <span id="successes">0</span>
+        <p>Checkouts</p>
+      </div>
+      <div class="stat card">
+        <span id="successRate">0%</span>
+        <p>Success</p>
+      </div>
+      <div class="stat card">
+        <span id="streak">0</span>
+        <p>Streak</p>
+      </div>
+    </section>
+
+    <button id="resetBtn" class="text-button">Reset stats</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
